@@ -1,0 +1,21 @@
+# --- backend (Go) ---
+backend/bin/
+backend/storage/
+backend/.env
+backend/*.log
+
+# --- frontend (Node/Vite) ---
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# --- editors / OS ---
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# never commit real secrets
+*.pem
+*.key
